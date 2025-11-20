@@ -1,8 +1,6 @@
 module github.com/utmstack/UTMStack/installer
 
-go 1.21.0
-
-toolchain go1.22.1
+go 1.23.0
 
 require (
 	github.com/cloudfoundry/gosigar v1.3.60
@@ -20,8 +18,8 @@ require (
 	github.com/shoenig/test v1.8.0 // indirect
 	github.com/tklauser/numcpus v0.7.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
-	golang.org/x/net v0.25.0 // indirect
-	golang.org/x/sys v0.20.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
 )
 
 require (
